@@ -69,7 +69,7 @@ class Slide extends Repository
         $orderBy = match ($sort) {
             'oldest' => 'id ASC',
             'latest' => 'id DESC',
-            default => 'priority ASC, id DESC',
+            default => 'priority ASC',
         };
 
         $builder->orderBy($orderBy);
