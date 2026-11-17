@@ -28,7 +28,7 @@
     "league/commonmark": "^2.8",
     "robmorgan/phinx": "^0.16",
     "hyperf/pimple": "~2.2.0",
-    "yansongda/pay": "dev-master",
+    "yansongda/pay": "^3.8.0@beta",
     "sqids/sqids": "^0.5.0"
   },
   "require-dev": {

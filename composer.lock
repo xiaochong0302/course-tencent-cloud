@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3faacda0c5b9ffed502a7347292e5a78",
+    "content-hash": "92ec21488c00c7472574296926fde19f",
     "packages": [
         {
             "name": "adamz01h/php-cron-scheduler",
@@ -3944,11 +3944,11 @@
         },
         {
             "name": "yansongda/pay",
-            "version": "dev-master",
+            "version": "v3.8.0-beta.9",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/yansongda/pay/dev-master/yansongda-pay-dev-master.zip",
-                "reference": "d1b354bc7808d00b75dd7b2038eb5359e90bafec",
+                "url": "https://mirrors.tencent.com/repository/composer/yansongda/pay/v3.8.0-beta.9/yansongda-pay-v3.8.0-beta.9.zip",
+                "reference": "11a355af34cec889814430352bf50b884a9ffae9",
                 "shasum": ""
             },
             "require": {
@@ -3959,7 +3959,7 @@
                 "ext-simplexml": "*",
                 "php": ">=8.2",
                 "yansongda/artful": "~1.2.0",
-                "yansongda/supports": "~4.1.0"
+                "yansongda/supports": "~4.1.2"
             },
             "conflict": {
                 "hyperf/framework": "<3.0"
@@ -3971,8 +3971,8 @@
                 "jetbrains/phpstorm-attributes": "^1.1",
                 "mockery/mockery": "^1.6",
                 "monolog/monolog": "^3.0",
+                "pestphp/pest": "^3.0",
                 "phpstan/phpstan": "^1.0.0 || ^2.0.0",
-                "phpunit/phpunit": "^11.5",
                 "symfony/event-dispatcher": "^6.4",
                 "symfony/http-foundation": "^6.4",
                 "symfony/psr-http-message-bridge": "^6.4",
@@ -4004,7 +4004,7 @@
                 "issues": "https://github.com/yansongda/pay/issues",
                 "source": "https://github.com/yansongda/pay"
             },
-            "time": "2026-09-11T10:33:37+00:00"
+            "time": "2026-11-02T15:56:58+00:00"
         },
         {
             "name": "yansongda/supports",
@@ -4271,7 +4271,7 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
-        "yansongda/pay": 20
+        "yansongda/pay": 10
     },
     "prefer-stable": false,
     "prefer-lowest": false,

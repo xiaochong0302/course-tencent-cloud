@@ -25,7 +25,7 @@ class Vip extends Repository
      * @param int $limit
      * @return PagerRepoInterface
      */
-    public function paginate(array $where = [], string $sort = 'latest', int $page = 1, int $limit = 15): PagerRepoInterface
+    public function paginate(array $where = [], string $sort = 'price', int $page = 1, int $limit = 15): PagerRepoInterface
     {
         $builder = $this->modelsManager->createBuilder();
 
@@ -42,9 +42,9 @@ class Vip extends Repository
         }
 
         $orderBy = match ($sort) {
-            'price' => 'price ASC',
             'oldest' => 'id ASC',
-            default => 'id DESC',
+            'latest' => 'id DESC',
+            default => 'price ASC',
         };
 
         $builder->orderBy($orderBy);
@@ -64,7 +64,7 @@ class Vip extends Repository
      * @param int $limit
      * @return ResultsetInterface|Resultset|PageModel[]
      */
-    public function findAll(array $where = [], string $sort = 'latest', int $limit = 10000)
+    public function findAll(array $where = [], string $sort = 'price', int $limit = 10000)
     {
         /**
          * 一个偷懒的实现，适用于中小体量数据
