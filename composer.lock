@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "92ec21488c00c7472574296926fde19f",
+    "content-hash": "43a9bff1699be47a117ce3b7cef4e335",
     "packages": [
         {
             "name": "adamz01h/php-cron-scheduler",
@@ -113,11 +113,11 @@
         },
         {
             "name": "cakephp/chronos",
-            "version": "3.5.1",
+            "version": "3.5.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/cakephp/chronos/3.5.1/cakephp-chronos-3.5.1.zip",
-                "reference": "00c16f165a762226d58f9cf88f43e54e41093f84",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/chronos/3.5.2/cakephp-chronos-3.5.2.zip",
+                "reference": "14cdc15ced007a71fff2482d2b993223cb0c33a7",
                 "shasum": ""
             },
             "require": {
@@ -162,14 +162,65 @@
                 "issues": "https://github.com/cakephp/chronos/issues",
                 "source": "https://github.com/cakephp/chronos"
             },
-            "time": "2026-09-06T02:30:12+00:00"
+            "time": "2026-11-27T22:13:13+00:00"
+        },
+        {
+            "name": "cakephp/collection",
+            "version": "5.4.5",
+            "dist": {
+                "type": "zip",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/collection/5.4.5/cakephp-collection-5.4.5.zip",
+                "reference": "2b5a5d149ceefcbdc9fa1ace13c1dd3eef36fbe9",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-5.next": "5.5.x-dev"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "functions.php"
+                ],
+                "psr-4": {
+                    "Cake\\Collection\\": "."
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "CakePHP Community",
+                    "homepage": "https://github.com/cakephp/collection/graphs/contributors"
+                }
+            ],
+            "description": "Work easily with arrays and iterators by having a battery of utility traversal methods",
+            "homepage": "https://cakephp.org",
+            "keywords": [
+                "arrays",
+                "cakephp",
+                "collections",
+                "iterators"
+            ],
+            "support": {
+                "forum": "https://stackoverflow.com/tags/cakephp",
+                "irc": "irc://irc.freenode.org/cakephp",
+                "issues": "https://github.com/cakephp/cakephp/issues",
+                "source": "https://github.com/cakephp/collection"
+            },
+            "time": "2026-10-09T16:48:13+00:00"
         },
         {
             "name": "cakephp/core",
-            "version": "5.4.3",
+            "version": "5.4.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/cakephp/core/5.4.3/cakephp-core-5.4.3.zip",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/core/5.4.5/cakephp-core-5.4.5.zip",
                 "reference": "55c9f6ec8a11f6c946cad5bc6e8da18d6d98ae06",
                 "shasum": ""
             },
@@ -227,11 +278,11 @@
         },
         {
             "name": "cakephp/database",
-            "version": "5.4.3",
+            "version": "5.4.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/cakephp/database/5.4.3/cakephp-database-5.4.3.zip",
-                "reference": "25abb44fdbb80b0700ae0a8649a19653253940ff",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/database/5.4.5/cakephp-database-5.4.5.zip",
+                "reference": "bdca4b2d116b00399ec71b4cba6e1fcf6a004f90",
                 "shasum": ""
             },
             "require": {
@@ -248,9 +299,10 @@
                 "cakephp/utility": "^5.4.0"
             },
             "suggest": {
+                "cakephp/cache": "If you want to cache schema metadata without providing a cacher yourself.",
                 "cakephp/i18n": "If you are using locale-aware datetime formats.",
                 "cakephp/log": "If you want to use query logging without providing a logger yourself.",
-                "cakephp/utility": "If you want to use EnumLabelTrait."
+                "cakephp/utility": "If you want to use EnumLabelTrait or the UUID types."
             },
             "type": "library",
             "extra": {
@@ -287,31 +339,29 @@
                 "issues": "https://github.com/cakephp/cakephp/issues",
                 "source": "https://github.com/cakephp/database"
             },
-            "time": "2026-10-03T03:38:06+00:00"
+            "time": "2026-11-17T07:37:48+00:00"
         },
         {
             "name": "cakephp/datasource",
-            "version": "5.4.3",
+            "version": "5.4.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/cakephp/datasource/5.4.3/cakephp-datasource-5.4.3.zip",
-                "reference": "cec80f34828d4aeaf24f75097055cd1466e1aec7",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/datasource/5.4.5/cakephp-datasource-5.4.5.zip",
+                "reference": "2489db4370823600e49dbad5c553472c7c407c2d",
                 "shasum": ""
             },
             "require": {
+                "cakephp/collection": "^5.4.0",
                 "cakephp/core": "^5.4.0",
+                "cakephp/utility": "^5.4.0",
                 "php": ">=8.2",
                 "psr/simple-cache": "^2.0 || ^3.0"
             },
             "require-dev": {
-                "cakephp/cache": "^5.4.0",
-                "cakephp/collection": "^5.4.0",
-                "cakephp/utility": "^5.4.0"
+                "cakephp/cache": "^5.4.0"
             },
             "suggest": {
-                "cakephp/cache": "If you decide to use Query caching.",
-                "cakephp/collection": "If you decide to use ResultSetInterface.",
-                "cakephp/utility": "If you decide to use EntityTrait."
+                "cakephp/cache": "If you decide to use Query caching."
             },
             "type": "library",
             "extra": {
@@ -348,15 +398,15 @@
                 "issues": "https://github.com/cakephp/cakephp/issues",
                 "source": "https://github.com/cakephp/datasource"
             },
-            "time": "2026-08-24T11:32:41+00:00"
+            "time": "2026-11-13T15:47:30+00:00"
         },
         {
             "name": "cakephp/event",
-            "version": "5.4.3",
+            "version": "5.4.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/cakephp/event/5.4.3/cakephp-event-5.4.3.zip",
-                "reference": "28e2797bda517cbac7fa683415f7bbc2774de103",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/event/5.4.5/cakephp-event-5.4.5.zip",
+                "reference": "6dc5fa98e26408cce41ccd7cc19c753754cc11af",
                 "shasum": ""
             },
             "require": {
@@ -397,15 +447,15 @@
                 "issues": "https://github.com/cakephp/cakephp/issues",
                 "source": "https://github.com/cakephp/event"
             },
-            "time": "2026-08-24T11:32:41+00:00"
+            "time": "2026-10-09T16:48:13+00:00"
         },
         {
             "name": "cakephp/utility",
-            "version": "5.4.3",
+            "version": "5.4.5",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/cakephp/utility/5.4.3/cakephp-utility-5.4.3.zip",
-                "reference": "20f1749f19ed59b5fbc900e683acc72fa2938c17",
+                "url": "https://mirrors.tencent.com/repository/composer/cakephp/utility/5.4.5/cakephp-utility-5.4.5.zip",
+                "reference": "bc60a49daac4fdf05bcd3203873055b4669ac364",
                 "shasum": ""
             },
             "require": {
@@ -413,6 +463,7 @@
                 "php": ">=8.2"
             },
             "suggest": {
+                "cakephp/i18n": "To translate the default conjunction of Text::toList()",
                 "ext-intl": "To use Text::transliterate() or Text::slug()",
                 "lib-ICU": "To use Text::transliterate() or Text::slug()"
             },
@@ -455,7 +506,7 @@
                 "issues": "https://github.com/cakephp/cakephp/issues",
                 "source": "https://github.com/cakephp/utility"
             },
-            "time": "2026-09-26T06:05:31+00:00"
+            "time": "2026-11-13T15:48:05+00:00"
         },
         {
             "name": "dasprid/enum",
@@ -572,11 +623,11 @@
         },
         {
             "name": "dragonmantank/cron-expression",
-            "version": "v3.6.0",
+            "version": "v3.6.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/dragonmantank/cron-expression/v3.6.0/dragonmantank-cron-expression-v3.6.0.zip",
-                "reference": "d61a8a9604ec1f8c3d150d09db6ce98b32675013",
+                "url": "https://mirrors.tencent.com/repository/composer/dragonmantank/cron-expression/v3.6.1/dragonmantank-cron-expression-v3.6.1.zip",
+                "reference": "4189372ffeff09bf14f731f67a9de90c7b413ebe",
                 "shasum": ""
             },
             "require": {
@@ -587,8 +638,8 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.32|^2.1.31",
-                "phpunit/phpunit": "^8.5.48|^9.0"
+                "phpstan/phpstan": "^2.1.31",
+                "phpunit/phpunit": "^11.5.43 || ^12.4"
             },
             "type": "library",
             "extra": {
@@ -618,9 +669,9 @@
             ],
             "support": {
                 "issues": "https://github.com/dragonmantank/cron-expression/issues",
-                "source": "https://github.com/dragonmantank/cron-expression/tree/v3.6.0"
+                "source": "https://github.com/dragonmantank/cron-expression/tree/v3.6.1"
             },
-            "time": "2025-10-31T18:51:33+00:00"
+            "time": "2026-10-19T17:53:57+00:00"
         },
         {
             "name": "endroid/qr-code",
@@ -684,6 +735,61 @@
                 "source": "https://github.com/endroid/qr-code/tree/3.9.7"
             },
             "time": "2021-04-20T19:10:54+00:00"
+        },
+        {
+            "name": "godruoyi/php-snowflake",
+            "version": "3.2.3",
+            "dist": {
+                "type": "zip",
+                "url": "https://mirrors.tencent.com/repository/composer/godruoyi/php-snowflake/3.2.3/godruoyi-php-snowflake-3.2.3.zip",
+                "reference": "46bf78bdf4bb42186216c082b4abc32eea77c6a4",
+                "shasum": ""
+            },
+            "require": {
+                "php-64bit": ">=8.1"
+            },
+            "require-dev": {
+                "ext-redis": "*",
+                "ext-swoole": "*",
+                "illuminate/contracts": "^10.0 || ^11.0",
+                "laravel/pint": "^1.10",
+                "phpstan/phpstan": "^1.10",
+                "phpunit/phpunit": "^10",
+                "predis/predis": "^2.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Godruoyi\\Snowflake\\": "src"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Godruoyi",
+                    "email": "g@godruoyi.com"
+                }
+            ],
+            "description": "An ID Generator for PHP based on Snowflake Algorithm (Twitter announced).",
+            "homepage": "https://github.com/godruoyi/php-snowflake",
+            "keywords": [
+                "Unique ID",
+                "laravel snowflake",
+                "order id",
+                "php snowflake",
+                "php sonyflake",
+                "php unique id",
+                "snowflake algorithm",
+                "sonyflake",
+                "unique order id"
+            ],
+            "support": {
+                "issues": "https://github.com/godruoyi/php-snowflake/issues",
+                "source": "https://github.com/godruoyi/php-snowflake/tree/3.2.3"
+            },
+            "time": "2026-04-23T01:56:44+00:00"
         },
         {
             "name": "guzzlehttp/command",
@@ -751,17 +857,17 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.15.5",
+            "version": "7.18.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/guzzle/7.15.5/guzzlehttp-guzzle-7.15.5.zip",
-                "reference": "ee80339fd9177ba44c49cdb653ff02a4d1106b9a",
+                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/guzzle/7.18.0/guzzlehttp-guzzle-7.18.0.zip",
+                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^2.5.3",
-                "guzzlehttp/psr7": "^2.13.1",
+                "guzzlehttp/promises": "^2.6.2",
+                "guzzlehttp/psr7": "^2.13.7",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -774,7 +880,7 @@
                 "bamarni/composer-bin-plugin": "^1.8.2",
                 "ext-curl": "*",
                 "guzzle/client-integration-tests": "3.0.3",
-                "guzzlehttp/test-server": "^0.7",
+                "guzzlehttp/test-server": "^0.8",
                 "php-http/message-factory": "^1.1",
                 "phpunit/phpunit": "^8.5.52 || ^9.6.34",
                 "psr/log": "^1.1 || ^2.0 || ^3.0"
@@ -853,17 +959,17 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.15.5"
+                "source": "https://github.com/guzzle/guzzle/tree/7.18.0"
             },
-            "time": "2026-08-24T09:21:06+00:00"
+            "time": "2026-12-10T17:25:01+00:00"
         },
         {
             "name": "guzzlehttp/guzzle-services",
-            "version": "1.7.4",
+            "version": "1.7.6",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/guzzle-services/1.7.4/guzzlehttp-guzzle-services-1.7.4.zip",
-                "reference": "c5e0bb0ed7cfe6a69ed2186d035d1d85d1097f4a",
+                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/guzzle-services/1.7.6/guzzlehttp-guzzle-services-1.7.6.zip",
+                "reference": "a15938cf2d550006b0f95630f23ef8ad22f5a2b2",
                 "shasum": ""
             },
             "require": {
@@ -923,17 +1029,17 @@
             "description": "Provides an implementation of the Guzzle Command library that uses Guzzle service descriptions to describe web services, serialize requests, and parse responses into easy to use model structures.",
             "support": {
                 "issues": "https://github.com/guzzle/guzzle-services/issues",
-                "source": "https://github.com/guzzle/guzzle-services/tree/1.7.4"
+                "source": "https://github.com/guzzle/guzzle-services/tree/1.7.6"
             },
-            "time": "2026-08-24T09:41:24+00:00"
+            "time": "2026-11-22T16:39:11+00:00"
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.5.3",
+            "version": "2.6.2",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/promises/2.5.3/guzzlehttp-promises-2.5.3.zip",
-                "reference": "cde49999552d185d64715fe9c1f77a2aadd2f9f1",
+                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/promises/2.6.2/guzzlehttp-promises-2.6.2.zip",
+                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
                 "shasum": ""
             },
             "require": {
@@ -987,17 +1093,17 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.5.3"
+                "source": "https://github.com/guzzle/promises/tree/2.6.2"
             },
-            "time": "2026-08-24T09:11:28+00:00"
+            "time": "2026-11-21T03:45:23+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.1",
+            "version": "2.13.7",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/psr7/2.13.1/guzzlehttp-psr7-2.13.1.zip",
-                "reference": "95e7828100de18b4e269fb1703be530082d5166d",
+                "url": "https://mirrors.tencent.com/repository/composer/guzzlehttp/psr7/2.13.7/guzzlehttp-psr7-2.13.7.zip",
+                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb",
                 "shasum": ""
             },
             "require": {
@@ -1086,9 +1192,9 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.1"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.7"
             },
-            "time": "2026-08-24T09:13:11+00:00"
+            "time": "2026-12-06T00:13:21+00:00"
         },
         {
             "name": "guzzlehttp/uri-template",
@@ -1565,11 +1671,11 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.3",
+            "version": "2.10.12",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/league/commonmark/2.10.3/league-commonmark-2.10.3.zip",
-                "reference": "6efbd9c472b91db0a3350fcd601c8332c2382e1f",
+                "url": "https://mirrors.tencent.com/repository/composer/league/commonmark/2.10.12/league-commonmark-2.10.12.zip",
+                "reference": "a5f8f142e6c17e01da2a1df5b4da00488cc77f47",
                 "shasum": ""
             },
             "require": {
@@ -1644,7 +1750,7 @@
                 "rss": "https://github.com/thephpleague/commonmark/releases.atom",
                 "source": "https://github.com/thephpleague/commonmark"
             },
-            "time": "2026-09-21T13:07:34+00:00"
+            "time": "2026-12-10T23:24:15+00:00"
         },
         {
             "name": "league/config",
@@ -1829,28 +1935,28 @@
         },
         {
             "name": "nette/schema",
-            "version": "v1.3.6",
+            "version": "v1.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/nette/schema/v1.3.6/nette-schema-v1.3.6.zip",
-                "reference": "c54350438cd6914616f790a49cb424605f421562",
+                "url": "https://mirrors.tencent.com/repository/composer/nette/schema/v1.4.0/nette-schema-v1.4.0.zip",
+                "reference": "af9fa8a86bfca9b02b10346220db26e62ef942ec",
                 "shasum": ""
             },
             "require": {
                 "nette/utils": "^4.0",
-                "php": "8.1 - 8.5"
+                "php": "8.1 - 8.6"
             },
             "require-dev": {
-                "nette/phpstan-rules": "^1.0",
+                "nette/phpstan-rules": "^1.0.7",
                 "nette/tester": "^2.6",
                 "phpstan/extension-installer": "^1.4@stable",
-                "phpstan/phpstan": "^2.1.39@stable",
+                "phpstan/phpstan": "^2.3@stable",
                 "tracy/tracy": "^2.8"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.3-dev"
+                    "dev-master": "1.4-dev"
                 }
             },
             "autoload": {
@@ -1870,35 +1976,35 @@
                 {
                     "name": "David Grudl",
                     "homepage": "https://davidgrudl.com"
-                },
-                {
-                    "name": "Nette Community",
-                    "homepage": "https://nette.org/contributors"
                 }
             ],
-            "description": "📐 Nette Schema: validating data structures against a given Schema.",
-            "homepage": "https://nette.org",
+            "description": "📐 Nette Schema: validates and normalizes data such as configuration or API input against a schema described in a few readable lines of PHP, with precise error messages.",
+            "homepage": "https://doc.nette.org/schema",
             "keywords": [
-                "config",
-                "nette"
+                "configuration",
+                "data validation",
+                "nette",
+                "normalization",
+                "schema",
+                "validation"
             ],
             "support": {
                 "issues": "https://github.com/nette/schema/issues",
-                "source": "https://github.com/nette/schema/tree/v1.3.6"
+                "source": "https://github.com/nette/schema/tree/v1.4.0"
             },
-            "time": "2026-08-16T21:58:41+00:00"
+            "time": "2026-10-22T02:12:50+00:00"
         },
         {
             "name": "nette/utils",
-            "version": "v4.1.5",
+            "version": "v4.1.6",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/nette/utils/v4.1.5/nette-utils-v4.1.5.zip",
-                "reference": "b043439dbdf954e6c28b5ea7e34b0100f83165e0",
+                "url": "https://mirrors.tencent.com/repository/composer/nette/utils/v4.1.6/nette-utils-v4.1.6.zip",
+                "reference": "6bf24518accf32cf845bca305e0b92078700fd01",
                 "shasum": ""
             },
             "require": {
-                "php": "8.2 - 8.5"
+                "php": "8.2 - 8.6"
             },
             "conflict": {
                 "nette/finder": "<3",
@@ -1969,17 +2075,17 @@
             ],
             "support": {
                 "issues": "https://github.com/nette/utils/issues",
-                "source": "https://github.com/nette/utils/tree/v4.1.5"
+                "source": "https://github.com/nette/utils/tree/v4.1.6"
             },
-            "time": "2026-07-17T23:02:45+00:00"
+            "time": "2026-10-20T17:07:56+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
-            "version": "v6.12.0",
+            "version": "v7.5.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/phpmailer/phpmailer/v6.12.0/phpmailer-phpmailer-v6.12.0.zip",
-                "reference": "d1ac35d784bf9f5e61b424901d5a014967f15b12",
+                "url": "https://mirrors.tencent.com/repository/composer/phpmailer/phpmailer/v7.5.0/phpmailer-phpmailer-v7.5.0.zip",
+                "reference": "1e4667f4341d9c084a5ab1f1cb8399f99f5a6741",
                 "shasum": ""
             },
             "require": {
@@ -1990,20 +2096,21 @@
             },
             "require-dev": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-                "doctrine/annotations": "^1.2.6 || ^1.13.3",
+                "doctrine/annotations": "^1.2.6",
                 "php-parallel-lint/php-console-highlighter": "^1.0.0",
                 "php-parallel-lint/php-parallel-lint": "^1.3.2",
-                "phpcompatibility/php-compatibility": "^9.3.5",
-                "roave/security-advisories": "dev-latest",
-                "squizlabs/php_codesniffer": "^3.7.2",
+                "phpcompatibility/php-compatibility": "^10.0.0@dev",
+                "squizlabs/php_codesniffer": "^3.13.6 || ^4.0.2",
                 "yoast/phpunit-polyfills": "^1.0.4"
             },
             "suggest": {
                 "decomplexity/SendOauth2": "Adapter for using XOAUTH2 authentication",
+                "directorytree/imapengine": "For uploading sent messages via IMAP, see gmail example",
+                "ext-imap": "Needed to support advanced email address parsing according to RFC822",
                 "ext-mbstring": "Needed to send email in multibyte encoding charset or decode encoded addresses",
                 "ext-openssl": "Needed for secure SMTP sending and DKIM signing",
-                "greew/oauth2-azure-provider": "Needed for Microsoft Azure XOAUTH2 authentication",
                 "hayageek/oauth2-yahoo": "Needed for Yahoo XOAUTH2 authentication",
+                "ipwsystems/oauth2-entraid-provider": "Needed for Microsoft Azure (Entra ID) XOAUTH2 authentication",
                 "league/oauth2-google": "Needed for Google XOAUTH2 authentication",
                 "psr/log": "For optional PSR-3 debug logging",
                 "symfony/polyfill-mbstring": "To support UTF-8 if the Mbstring PHP extension is not enabled (^1.2)",
@@ -2038,9 +2145,9 @@
             "description": "PHPMailer is a full-featured email creation and transfer class for PHP",
             "support": {
                 "issues": "https://github.com/PHPMailer/PHPMailer/issues",
-                "source": "https://github.com/PHPMailer/PHPMailer/tree/v6.12.0"
+                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.5.0"
             },
-            "time": "2025-10-15T16:49:08+00:00"
+            "time": "2026-12-07T09:11:57+00:00"
         },
         {
             "name": "pimple/pimple",
@@ -2679,61 +2786,12 @@
             "time": "2026-07-03T07:27:17+00:00"
         },
         {
-            "name": "sqids/sqids",
-            "version": "0.5.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/sqids/sqids/0.5.0/sqids-sqids-0.5.0.zip",
-                "reference": "d594b87134f581578422caca005bc7ec99f958b2",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^8.1"
-            },
-            "require-dev": {
-                "phpunit/phpunit": "^10.5|^11.2"
-            },
-            "suggest": {
-                "ext-bcmath": "Required to use BC Math arbitrary precision mathematics (*).",
-                "ext-gmp": "Required to use GNU multiple precision mathematics (*)."
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-main": "1.0-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Sqids\\": "src/"
-                }
-            },
-            "license": [
-                "MIT"
-            ],
-            "description": "Generate short YouTube-looking IDs from numbers",
-            "homepage": "https://sqids.org/php",
-            "keywords": [
-                "decode",
-                "encode",
-                "generate",
-                "hashids",
-                "ids",
-                "sqids"
-            ],
-            "support": {
-                "issues": "https://github.com/sqids/sqids-php/issues",
-                "source": "https://github.com/sqids/sqids-php/tree/0.5.0"
-            },
-            "time": "2025-01-05T05:37:48+00:00"
-        },
-        {
             "name": "symfony/config",
-            "version": "v8.1.5",
+            "version": "v8.2.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/config/v8.1.5/symfony-config-v8.1.5.zip",
-                "reference": "ec711a6c14ae287d9618fbd2c9de4e223a1a4b02",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/config/v8.2.1/symfony-config-v8.2.1.zip",
+                "reference": "f9f407cc0401aa8e0d91429a5136cfa8e3d41409",
                 "shasum": ""
             },
             "require": {
@@ -2777,29 +2835,29 @@
             "description": "Helps you find, load, combine, autofill and validate configuration values of any kind",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/config/tree/v8.1.5"
+                "source": "https://github.com/symfony/config/tree/v8.2.1"
             },
-            "time": "2026-08-20T09:59:12+00:00"
+            "time": "2026-12-10T11:05:09+00:00"
         },
         {
             "name": "symfony/console",
-            "version": "v8.1.8",
+            "version": "v8.2.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/console/v8.1.8/symfony-console-v8.1.8.zip",
-                "reference": "4b81146e3ee248ea969186f85499b54fbc78db08",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/console/v8.2.1/symfony-console-v8.2.1.zip",
+                "reference": "5388b16641eb82281608d24f1f00f91db9522f89",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/polyfill-mbstring": "^1.0",
-                "symfony/polyfill-php85": "^1.32",
+                "symfony/polyfill-php85": "^1.33",
                 "symfony/service-contracts": "^2.5|^3",
                 "symfony/string": "^7.4.6|^8.0.6"
             },
             "conflict": {
-                "symfony/dependency-injection": "<8.1",
+                "symfony/dependency-injection": "<8.2",
                 "symfony/event-dispatcher": "<8.1"
             },
             "provide": {
@@ -2808,7 +2866,7 @@
             "require-dev": {
                 "psr/log": "^1|^2|^3",
                 "symfony/config": "^7.4|^8.0",
-                "symfony/dependency-injection": "^8.1",
+                "symfony/dependency-injection": "^8.2",
                 "symfony/event-dispatcher": "^8.1",
                 "symfony/filesystem": "^7.4|^8.0",
                 "symfony/http-foundation": "^7.4|^8.0",
@@ -2853,17 +2911,17 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v8.1.8"
+                "source": "https://github.com/symfony/console/tree/v8.2.1"
             },
-            "time": "2026-09-18T16:00:27+00:00"
+            "time": "2026-12-10T11:05:09+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/deprecation-contracts/v3.7.1/symfony-deprecation-contracts-v3.7.1.zip",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/deprecation-contracts/v3.8.1/symfony-deprecation-contracts-v3.8.1.zip",
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
                 "shasum": ""
             },
             "require": {
@@ -2876,7 +2934,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -2900,17 +2958,17 @@
             "description": "A generic function and convention to trigger deprecation notices",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.8.1"
             },
-            "time": "2026-06-05T06:23:12+00:00"
+            "time": "2026-09-16T14:15:10+00:00"
         },
         {
             "name": "symfony/filesystem",
-            "version": "v8.1.6",
+            "version": "v8.2.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/filesystem/v8.1.6/symfony-filesystem-v8.1.6.zip",
-                "reference": "7599ebb855fede59413ddb7f15198d67bfcae7ba",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/filesystem/v8.2.1/symfony-filesystem-v8.2.1.zip",
+                "reference": "82878b4f7289184a4b6b4fb1faa7daed492703a3",
                 "shasum": ""
             },
             "require": {
@@ -2947,9 +3005,9 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v8.1.6"
+                "source": "https://github.com/symfony/filesystem/tree/v8.2.1"
             },
-            "time": "2026-08-23T10:06:25+00:00"
+            "time": "2026-11-29T17:33:35+00:00"
         },
         {
             "name": "symfony/options-resolver",
@@ -3061,11 +3119,11 @@
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-grapheme/v1.43.0/symfony-polyfill-intl-grapheme-v1.43.0.zip",
-                "reference": "5cac8f4db97208823aa353f59a01faad2da52c75",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-grapheme/v1.44.1/symfony-polyfill-intl-grapheme-v1.44.1.zip",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -3113,9 +3171,9 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1"
             },
-            "time": "2026-09-25T15:46:47+00:00"
+            "time": "2026-12-05T12:29:26+00:00"
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
@@ -3180,11 +3238,11 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-mbstring/v1.43.0/symfony-polyfill-mbstring-v1.43.0.zip",
-                "reference": "4d5d331bf731e0aedbc6b2f5e61135b7b7996a72",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-mbstring/v1.44.1/symfony-polyfill-mbstring-v1.44.1.zip",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -3235,9 +3293,9 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
-            "time": "2026-09-24T15:19:04+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php73",
@@ -3357,11 +3415,11 @@
         },
         {
             "name": "symfony/polyfill-php85",
-            "version": "v1.43.0",
+            "version": "v1.44.0",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-php85/v1.43.0/symfony-polyfill-php85-v1.43.0.zip",
-                "reference": "86a42cbcc07adc331481a5ab310a4024bfc227f6",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-php85/v1.44.0/symfony-polyfill-php85-v1.44.0.zip",
+                "reference": "94c794cb5ba51784bc259f11e9f128593297d8dc",
                 "shasum": ""
             },
             "require": {
@@ -3407,17 +3465,17 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php85/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php85/tree/v1.44.0"
             },
-            "time": "2026-09-25T15:46:47+00:00"
+            "time": "2026-10-30T15:20:09+00:00"
         },
         {
             "name": "symfony/property-access",
-            "version": "v5.4.45",
+            "version": "v5.4.57",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/property-access/v5.4.45/symfony-property-access-v5.4.45.zip",
-                "reference": "111e7ed617509f1a9139686055d234aad6e388e0",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/property-access/v5.4.57/symfony-property-access-v5.4.57.zip",
+                "reference": "0c973ba2c5e1ce7105e6e2857e0b84c692759aaf",
                 "shasum": ""
             },
             "require": {
@@ -3468,17 +3526,17 @@
                 "reflection"
             ],
             "support": {
-                "source": "https://github.com/symfony/property-access/tree/v5.4.45"
+                "source": "https://github.com/symfony/property-access/tree/v5.4.57"
             },
-            "time": "2024-09-25T14:11:13+00:00"
+            "time": "2026-11-05T21:11:59+00:00"
         },
         {
             "name": "symfony/property-info",
-            "version": "v6.4.46",
+            "version": "v6.4.51",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/property-info/v6.4.46/symfony-property-info-v6.4.46.zip",
-                "reference": "4789c9a2650f9285da6db0363ef40e5a21b42ce9",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/property-info/v6.4.51/symfony-property-info-v6.4.51.zip",
+                "reference": "c2c0e7d09f7b8dfc28842d48d45491ae283e7071",
                 "shasum": ""
             },
             "require": {
@@ -3534,17 +3592,17 @@
                 "validator"
             ],
             "support": {
-                "source": "https://github.com/symfony/property-info/tree/v6.4.46"
+                "source": "https://github.com/symfony/property-info/tree/v6.4.51"
             },
-            "time": "2026-09-03T19:31:46+00:00"
+            "time": "2026-11-23T08:14:24+00:00"
         },
         {
             "name": "symfony/service-contracts",
-            "version": "v3.7.3",
+            "version": "v3.8.1",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/service-contracts/v3.7.3/symfony-service-contracts-v3.7.3.zip",
-                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/service-contracts/v3.8.1/symfony-service-contracts-v3.8.1.zip",
+                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5",
                 "shasum": ""
             },
             "require": {
@@ -3562,7 +3620,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -3597,17 +3655,17 @@
                 "standards"
             ],
             "support": {
-                "source": "https://github.com/symfony/service-contracts/tree/v3.7.3"
+                "source": "https://github.com/symfony/service-contracts/tree/v3.8.1"
             },
-            "time": "2026-07-27T15:39:01+00:00"
+            "time": "2026-10-20T17:38:25+00:00"
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.19",
+            "version": "v7.4.26",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/string/v7.4.19/symfony-string-v7.4.19.zip",
-                "reference": "02731ce2bd26514bec9efc0baef2cd0b0cf67f46",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/string/v7.4.26/symfony-string-v7.4.26.zip",
+                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52",
                 "shasum": ""
             },
             "require": {
@@ -3664,17 +3722,17 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.19"
+                "source": "https://github.com/symfony/string/tree/v7.4.26"
             },
-            "time": "2026-09-11T14:46:58+00:00"
+            "time": "2026-12-09T10:56:27+00:00"
         },
         {
             "name": "tencentcloud/common",
-            "version": "3.0.1680",
+            "version": "3.0.1719",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/common/3.0.1680/tencentcloud-common-3.0.1680.zip",
-                "reference": "b8207a610e3d707cc023d3424f4d28c0b86f5cf8",
+                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/common/3.0.1719/tencentcloud-common-3.0.1719.zip",
+                "reference": "262ab4e67083df80ba9e547b20bc306c1147c5ef",
                 "shasum": ""
             },
             "require": {
@@ -3702,21 +3760,21 @@
             "homepage": "https://github.com/tencentcloud-sdk-php/common",
             "support": {
                 "issues": "https://github.com/tencentcloud-sdk-php/common/issues",
-                "source": "https://github.com/tencentcloud-sdk-php/common/tree/3.0.1680"
+                "source": "https://github.com/tencentcloud-sdk-php/common/tree/3.0.1719"
             },
-            "time": "2026-10-08T20:12:09+00:00"
+            "time": "2026-12-10T20:25:53+00:00"
         },
         {
             "name": "tencentcloud/sms",
-            "version": "3.0.1680",
+            "version": "3.0.1719",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/sms/3.0.1680/tencentcloud-sms-3.0.1680.zip",
-                "reference": "86c3c999eace56b652c9bb562e41c8035dae0d10",
+                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/sms/3.0.1719/tencentcloud-sms-3.0.1719.zip",
+                "reference": "83e42e8ffe0672889da55bc0762ad28e88ff5d56",
                 "shasum": ""
             },
             "require": {
-                "tencentcloud/common": ">=3.0.1680"
+                "tencentcloud/common": ">=3.0.1719"
             },
             "type": "library",
             "autoload": {
@@ -3739,21 +3797,21 @@
             "homepage": "https://github.com/tencentcloud-sdk-php/sms",
             "support": {
                 "issues": "https://github.com/tencentcloud-sdk-php/sms/issues",
-                "source": "https://github.com/tencentcloud-sdk-php/sms/tree/3.0.1680"
+                "source": "https://github.com/tencentcloud-sdk-php/sms/tree/3.0.1719"
             },
-            "time": "2026-10-08T20:39:41+00:00"
+            "time": "2026-12-10T21:12:34+00:00"
         },
         {
             "name": "tencentcloud/sts",
-            "version": "3.0.1680",
+            "version": "3.0.1719",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/sts/3.0.1680/tencentcloud-sts-3.0.1680.zip",
-                "reference": "26c93489a37f9e7d13775be7332f2908cd9e0750",
+                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/sts/3.0.1719/tencentcloud-sts-3.0.1719.zip",
+                "reference": "abd17329474afb0d155af21324f50e0c17cc4f81",
                 "shasum": ""
             },
             "require": {
-                "tencentcloud/common": ">=3.0.1680"
+                "tencentcloud/common": ">=3.0.1719"
             },
             "type": "library",
             "autoload": {
@@ -3776,21 +3834,21 @@
             "homepage": "https://github.com/tencentcloud-sdk-php/sts",
             "support": {
                 "issues": "https://github.com/tencentcloud-sdk-php/sts/issues",
-                "source": "https://github.com/tencentcloud-sdk-php/sts/tree/3.0.1680"
+                "source": "https://github.com/tencentcloud-sdk-php/sts/tree/3.0.1719"
             },
-            "time": "2026-10-08T20:41:25+00:00"
+            "time": "2026-12-10T21:14:15+00:00"
         },
         {
             "name": "tencentcloud/vod",
-            "version": "3.0.1680",
+            "version": "3.0.1719",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/vod/3.0.1680/tencentcloud-vod-3.0.1680.zip",
-                "reference": "3e297f975df2c303f7f179a9a58714be972336a2",
+                "url": "https://mirrors.tencent.com/repository/composer/tencentcloud/vod/3.0.1719/tencentcloud-vod-3.0.1719.zip",
+                "reference": "871446cdb8b42baec7f4e8b787b8a2fe9bda6a1c",
                 "shasum": ""
             },
             "require": {
-                "tencentcloud/common": ">=3.0.1680"
+                "tencentcloud/common": ">=3.0.1719"
             },
             "type": "library",
             "autoload": {
@@ -3813,9 +3871,9 @@
             "homepage": "https://github.com/tencentcloud-sdk-php/vod",
             "support": {
                 "issues": "https://github.com/tencentcloud-sdk-php/vod/issues",
-                "source": "https://github.com/tencentcloud-sdk-php/vod/tree/3.0.1680"
+                "source": "https://github.com/tencentcloud-sdk-php/vod/tree/3.0.1719"
             },
-            "time": "2026-10-08T20:53:23+00:00"
+            "time": "2026-12-10T21:25:54+00:00"
         },
         {
             "name": "whichbrowser/parser",
@@ -3944,11 +4002,11 @@
         },
         {
             "name": "yansongda/pay",
-            "version": "v3.8.0-beta.9",
+            "version": "v3.8.0-beta.10",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/yansongda/pay/v3.8.0-beta.9/yansongda-pay-v3.8.0-beta.9.zip",
-                "reference": "11a355af34cec889814430352bf50b884a9ffae9",
+                "url": "https://mirrors.tencent.com/repository/composer/yansongda/pay/v3.8.0-beta.10/yansongda-pay-v3.8.0-beta.10.zip",
+                "reference": "ee0b0aecfccfe1397954867d7f992237acf206ac",
                 "shasum": ""
             },
             "require": {
@@ -4004,15 +4062,15 @@
                 "issues": "https://github.com/yansongda/pay/issues",
                 "source": "https://github.com/yansongda/pay"
             },
-            "time": "2026-11-02T15:56:58+00:00"
+            "time": "2026-11-29T16:18:47+00:00"
         },
         {
             "name": "yansongda/supports",
-            "version": "v4.1.2",
+            "version": "v4.1.3",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/yansongda/supports/v4.1.2/yansongda-supports-v4.1.2.zip",
-                "reference": "e0c4a2581938ad081960ccf41b26f5185cc657d5",
+                "url": "https://mirrors.tencent.com/repository/composer/yansongda/supports/v4.1.3/yansongda-supports-v4.1.3.zip",
+                "reference": "ca6257904640a5129f7041810be128eb3b7385fe",
                 "shasum": ""
             },
             "require": {
@@ -4058,7 +4116,7 @@
                 "issues": "https://github.com/yansongda/supports/issues",
                 "source": "https://github.com/yansongda/supports"
             },
-            "time": "2026-09-09T01:50:28+00:00"
+            "time": "2026-10-10T15:52:54+00:00"
         },
         {
             "name": "zoujingli/ip2region",
@@ -4276,7 +4334,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "ext-phalcon": "~5.9",
+        "ext-phalcon": "~5.0",
         "ext-redis": "~6.0",
         "ext-apcu": "*",
         "ext-pdo": "*",

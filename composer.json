@@ -1,6 +1,6 @@
 {
   "require": {
-    "ext-phalcon": "~5.9",
+    "ext-phalcon": "~5.0",
     "ext-redis": "~6.0",
     "ext-apcu": "*",
     "ext-pdo": "*",
@@ -13,8 +13,8 @@
     "ext-bcmath": "*",
     "ext-xlswriter": "*",
     "ext-zend-opcache": "*",
-    "guzzlehttp/guzzle": "^7.9",
-    "phpmailer/phpmailer": "^6.10",
+    "guzzlehttp/guzzle": "^7.15",
+    "phpmailer/phpmailer": "^7.3",
     "adamz01h/php-cron-scheduler": "^3.0",
     "tencentcloud/common": "^3.0",
     "tencentcloud/sts": "^3.0",
@@ -25,14 +25,14 @@
     "hightman/xunsearch": "^1.4",
     "endroid/qr-code": "^3.9",
     "zoujingli/ip2region": "^2.0",
-    "league/commonmark": "^2.8",
+    "league/commonmark": "^2.10",
     "robmorgan/phinx": "^0.16",
     "hyperf/pimple": "~2.2.0",
     "yansongda/pay": "^3.8.0@beta",
-    "sqids/sqids": "^0.5.0"
+    "godruoyi/php-snowflake": "^3.2"
   },
   "require-dev": {
-    "xiaochong0302/phalcon-ide-stubs": "^5.20.3",
+    "xiaochong0302/phalcon-ide-stubs": "^5.23",
     "odan/phinx-migrations-generator": "^6.3"
   },
   "repositories": {

@@ -1,9 +1,18 @@
+### [v2.0.3](https://gitee.com/koogua/ctc-pro-v2/releases/v2.0.5)(2026-12-10)
+
+- 【优化】关闭考试任务
+- 【优化】使用snowflake生成ID
+- 【优化】HLS播放增加destroy监听
+- 【更新】composer包版本
+
 ### [v2.0.2](https://gitee.com/koogua/course-tencent-cloud/releases/v2.0.2)(2026-11-10)
 
 - 【修正】限制设备同时在线
 - 【优化】退款确认页权限检查
 - 【优化】加速Setting配置信息读取
 - 【优化】加速Error错误信息读取
+- 【优化】PagerQuery默认参数
+- 【更新】yansongda/pay版本
 
 ### [v2.0.1](https://gitee.com/koogua/course-tencent-cloud/releases/v2.0.1)(2026-10-12)
 

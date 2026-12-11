@@ -180,6 +180,16 @@ $config['cors']['allow_headers'] = '*';
 $config['cors']['allow_methods'] = ['GET', 'POST', 'OPTIONS'];
 
 /**
+ * 雪花算法（Datacenter ID）
+ */
+$config['snowflake']['datacenter_id'] = 1;
+
+/**
+ * 雪花算法（Worker ID）
+ */
+$config['snowflake']['worker_id'] = 1;
+
+/**
  * 交易有效期（秒）
  */
 $config['trade']['lifetime'] = 15 * 60;
