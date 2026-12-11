@@ -27,7 +27,6 @@
 
 {% block include_js %}
 
-    {{ js_include('lib/dplayer/hls.min.js') }}
     {{ js_include('lib/dplayer/DPlayer.min.js') }}
 
 {% endblock %}

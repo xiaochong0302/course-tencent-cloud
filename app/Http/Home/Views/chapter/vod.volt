@@ -59,7 +59,6 @@
 {% block include_js %}
 
     {{ js_include('lib/clipboard.min.js') }}
-    {{ js_include('lib/dplayer/hls.min.js') }}
     {{ js_include('lib/dplayer/DPlayer.min.js') }}
     {{ js_include('home/js/chapter.vod.player.js') }}
     {{ js_include('home/js/course.share.js') }}

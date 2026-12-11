@@ -22,7 +22,7 @@ class AppInfo
 
     protected string $link = 'https://www.koogua.com';
 
-    protected string $version = '2.0.2';
+    protected string $version = '2.0.3';
 
     public function __get(string $name): ?string
     {
