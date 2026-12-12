@@ -13,15 +13,28 @@ use Phalcon\Paginator\RepositoryInterface as PagerRepoInterface;
 abstract class Handler extends LogicService
 {
 
+    /**
+     * 最大查询字节数
+     *
+     * @var int
+     */
+    protected int $maxQueryBytes = 100;
+
     abstract function search(): PagerRepoInterface;
 
     abstract function getHotQuery(int $limit, string $type): array;
 
     abstract function getRelatedQuery(string $query, int $limit): array;
 
-    protected function handleKeywords(string $str): string
+    protected function handleKeywords(string $keywords): string
     {
-        return kg_substr($str, 0, 50, '');
+        $maxBytes = $this->maxQueryBytes;
+
+        if (strlen($keywords) > $maxBytes) {
+            $keywords = mb_strcut($keywords, 0, $maxBytes, 'UTF-8');
+        }
+
+        return $keywords;
     }
 
 }

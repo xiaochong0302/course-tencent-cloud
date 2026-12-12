@@ -10,6 +10,7 @@
     "ext-pcntl": "*",
     "ext-libxml": "*",
     "ext-fileinfo": "*",
+    "ext-mbstring": "*",
     "ext-bcmath": "*",
     "ext-xlswriter": "*",
     "ext-zend-opcache": "*",
