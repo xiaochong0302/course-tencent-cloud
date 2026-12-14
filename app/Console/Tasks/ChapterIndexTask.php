@@ -23,7 +23,7 @@ class ChapterIndexTask extends Task
     public function searchAction(string $query): void
     {
         if (strlen($query) == 0) {
-            exit('please enter a query word' . PHP_EOL);
+            exit('please specify a query word' . PHP_EOL);
         }
 
         $handler = new ChapterSearcher();
@@ -54,11 +54,13 @@ class ChapterIndexTask extends Task
     /**
      * 重建索引
      *
-     * @command: php console.php chapter_index rebuild
+     * @command: php console.php chapter_index rebuild {?limit}
      */
-    public function rebuildAction(): void
+    public function rebuildAction(int $limit = 1000): void
     {
-        $chapters = $this->findChapters();
+        $lastId = 0;
+
+        $chapters = $this->findChapters($lastId, $limit);
 
         if ($chapters->count() == 0) return;
 
@@ -70,11 +72,33 @@ class ChapterIndexTask extends Task
 
         echo '------ start rebuild chapter index ------' . PHP_EOL;
 
+        $index->stopRebuild();
+
         $index->beginRebuild();
 
-        foreach ($chapters as $chapter) {
-            $document = $doc->setDocument($chapter);
-            $index->add($document);
+        $total = 0;
+
+        while (true) {
+
+            $count = $chapters->count();
+
+            $index->openBuffer();
+
+            foreach ($chapters as $chapter) {
+                $document = $doc->setDocument($chapter);
+                $index->add($document);
+                $lastId = $chapter->id;
+            }
+
+            $index->closeBuffer();
+
+            $total += $count;
+
+            $this->infoPrint(sprintf('rebuild chapter index progress: %d, last id: %d', $total, $lastId));
+
+            if ($count < $limit) break;
+
+            $chapters = $this->findChapters($lastId, $limit);
         }
 
         $index->endRebuild();
@@ -121,14 +145,19 @@ class ChapterIndexTask extends Task
     /**
      * 查找课时
      *
+     * @param int $lastId
+     * @param int $limit
      * @return ResultsetInterface|ChapterModel[]
      */
-    protected function findChapters()
+    protected function findChapters(int $lastId = 0, int $limit = 1000)
     {
         return ChapterModel::query()
-            ->where('published = 1')
+            ->where('id > :id:', ['id' => $lastId])
+            ->andWhere('published = 1')
             ->andWhere('deleted = 0')
             ->andWhere('parent_id > 0')
+            ->orderBy('id ASC')
+            ->limit($limit)
             ->execute();
     }
 

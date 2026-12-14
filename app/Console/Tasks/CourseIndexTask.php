@@ -24,7 +24,7 @@ class CourseIndexTask extends Task
     public function searchAction(string $query): void
     {
         if (strlen($query) == 0) {
-            exit('please special a query word' . PHP_EOL);
+            exit('please specify a query word' . PHP_EOL);
         }
 
         $handler = new CourseSearcher();
@@ -55,11 +55,13 @@ class CourseIndexTask extends Task
     /**
      * 重建索引
      *
-     * @command: php console.php course_index rebuild
+     * @command: php console.php course_index rebuild {?limit}
      */
-    public function rebuildAction(): void
+    public function rebuildAction(int $limit = 1000): void
     {
-        $courses = $this->findCourses();
+        $lastId = 0;
+
+        $courses = $this->findCourses($lastId, $limit);
 
         if ($courses->count() == 0) return;
 
@@ -71,11 +73,33 @@ class CourseIndexTask extends Task
 
         echo '------ start rebuild course index ------' . PHP_EOL;
 
+        $index->stopRebuild();
+
         $index->beginRebuild();
 
-        foreach ($courses as $course) {
-            $document = $doc->setDocument($course);
-            $index->add($document);
+        $total = 0;
+
+        while (true) {
+
+            $count = $courses->count();
+
+            $index->openBuffer();
+
+            foreach ($courses as $course) {
+                $document = $doc->setDocument($course);
+                $index->add($document);
+                $lastId = $course->id;
+            }
+
+            $index->closeBuffer();
+
+            $total += $count;
+
+            $this->infoPrint(sprintf('rebuild course index progress: %d, last id: %d', $total, $lastId));
+
+            if ($count < $limit) break;
+
+            $courses = $this->findCourses($lastId, $limit);
         }
 
         $index->endRebuild();
@@ -122,13 +146,18 @@ class CourseIndexTask extends Task
     /**
      * 查找课程
      *
+     * @param int $lastId
+     * @param int $limit
      * @return ResultsetInterface|Resultset|CourseModel[]
      */
-    protected function findCourses()
+    protected function findCourses(int $lastId = 0, int $limit = 1000)
     {
         return CourseModel::query()
-            ->where('published = 1')
+            ->where('id > :id:', ['id' => $lastId])
+            ->andWhere('published = 1')
             ->andWhere('deleted = 0')
+            ->orderBy('id ASC')
+            ->limit($limit)
             ->execute();
     }
 
