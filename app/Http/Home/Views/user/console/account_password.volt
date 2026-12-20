@@ -12,9 +12,9 @@
                 <form class="layui-form security-form" method="POST" action="{{ url({'for':'home.account.update_pwd'}) }}">
                     {% if account.password|length > 0 %}
                         <div class="layui-form-item">
-                            <label class="layui-form-label">原始密码</label>
+                            <label class="layui-form-label">当前密码</label>
                             <div class="layui-input-block">
-                                <input class="layui-input" type="password" name="origin_password" placeholder="请输入当前登录密码" lay-affix="eye" lay-verify="required">
+                                <input class="layui-input" type="password" name="current_password" placeholder="请输入当前登录密码" lay-affix="eye" lay-verify="required">
                             </div>
                         </div>
                     {% endif %}

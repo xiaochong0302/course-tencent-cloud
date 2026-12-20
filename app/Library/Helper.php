@@ -592,9 +592,9 @@ function kg_anonymous(string $str): string
 function kg_human_number(int $number): string
 {
     if ($number > 100000000) {
-        $result = round($number / 100000000, 1) . '亿';
+        $result = sprintf('%.1f亿', round($number / 100000000, 1));
     } elseif ($number > 10000) {
-        $result = round($number / 10000, 1) . '万';
+        $result = sprintf('%.1f万', round($number / 10000, 1));
     } else {
         $result = $number;
     }

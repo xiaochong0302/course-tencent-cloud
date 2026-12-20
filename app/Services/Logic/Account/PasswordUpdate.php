@@ -32,7 +32,8 @@ class PasswordUpdate extends LogicService
          * 未设置过密码不检查原密码
          */
         if (!empty($account->password)) {
-            $accountValidator->checkOriginPassword($account, $post['origin_password']);
+            $currentPassword = $post['current_password'] ?? $post['origin_password'];
+            $accountValidator->checkCurrentPassword($account, $currentPassword);
         }
 
         $newPassword = $accountValidator->checkPassword($post['new_password']);
