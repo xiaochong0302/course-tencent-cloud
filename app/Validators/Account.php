@@ -87,12 +87,12 @@ class Account extends Validator
         }
     }
 
-    public function checkOriginPassword(AccountModel $account, string $password): void
+    public function checkCurrentPassword(AccountModel $account, string $password): void
     {
         $hash = PasswordUtil::hash($password, $account->salt);
 
         if ($hash != $account->password) {
-            throw new BadRequestException('account.origin_pwd_incorrect');
+            throw new BadRequestException('account.current_pwd_incorrect');
         }
     }
 
