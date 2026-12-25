@@ -57,7 +57,7 @@ $scheduler->php($script, $bin, ['--task' => 'sync_app_info', '--action' => 'main
 $scheduler->php($script, $bin, ['--task' => 'clean_tmp_dir', '--action' => 'main'])
     ->daily(3, 3);
 
-$scheduler->php($script, $bin, ['--task' => 'sitemap', '--action' => 'main'])
+$scheduler->php($script, $bin, ['--task' => 'sync_sitemap', '--action' => 'main'])
     ->daily(4, 1);
 
 $scheduler->php($script, $bin, ['--task' => 'delete_origin_media', '--action' => 'main'])

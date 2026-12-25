@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "43a9bff1699be47a117ce3b7cef4e335",
+    "content-hash": "1a55338b790ab2bbfcccb813f439aaab",
     "packages": [
         {
             "name": "adamz01h/php-cron-scheduler",
@@ -4002,11 +4002,11 @@
         },
         {
             "name": "yansongda/pay",
-            "version": "v3.8.0-beta.10",
+            "version": "v3.8.0-beta.11",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/yansongda/pay/v3.8.0-beta.10/yansongda-pay-v3.8.0-beta.10.zip",
-                "reference": "ee0b0aecfccfe1397954867d7f992237acf206ac",
+                "url": "https://mirrors.tencent.com/repository/composer/yansongda/pay/v3.8.0-beta.11/yansongda-pay-v3.8.0-beta.11.zip",
+                "reference": "a73b65f909a5ec4f6f825951fb6fd424d01699b8",
                 "shasum": ""
             },
             "require": {
@@ -4062,7 +4062,7 @@
                 "issues": "https://github.com/yansongda/pay/issues",
                 "source": "https://github.com/yansongda/pay"
             },
-            "time": "2026-11-29T16:18:47+00:00"
+            "time": "2026-12-17T16:16:02+00:00"
         },
         {
             "name": "yansongda/supports",
@@ -4344,10 +4344,11 @@
         "ext-pcntl": "*",
         "ext-libxml": "*",
         "ext-fileinfo": "*",
+        "ext-mbstring": "*",
         "ext-bcmath": "*",
         "ext-xlswriter": "*",
         "ext-zend-opcache": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }

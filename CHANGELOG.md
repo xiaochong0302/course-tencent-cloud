@@ -1,5 +1,9 @@
 ### [v2.0.4](https://gitee.com/koogua/ctc-pro-v2/releases/v2.0.4)(2027-01-10)
 
+- 【优化】origin_password -> current_password
+- 【优化】composer.json中repositories配置
+- 【优化】.gitignore忽略条目
+- 【优化】xunsearch重建索引
 - 【优化】限制xunsearch搜索最大长度为100字节
 
 ### [v2.0.3](https://gitee.com/koogua/ctc-pro-v2/releases/v2.0.3)(2026-12-10)
