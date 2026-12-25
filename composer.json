@@ -37,7 +37,7 @@
     "odan/phinx-migrations-generator": "^6.3"
   },
   "repositories": {
-    "packagist": {
+    "packagist.org": {
       "type": "composer",
       "url": "https://mirrors.tencent.com/composer/"
     }

@@ -26,7 +26,7 @@
         <div class="layui-form-item">
             <div class="layui-input-block">
                 <div class="agree">
-                    <div class="left"><input id="cv-phone-agree" type="checkbox" name="agree" checked="checked" lay-skin="primary"></div>
+                    <div class="left"><input id="cv-phone-agree" type="checkbox" name="agree" lay-skin="primary"></div>
                     <div class="right">我已阅读并同意<a href="{{ terms_url }}" target="_blank">《用户协议》</a>和<a href="{{ privacy_url }}" target="_blank">《隐私政策》</a></div>
                 </div>
             </div>

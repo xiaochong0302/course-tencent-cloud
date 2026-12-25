@@ -11,6 +11,7 @@ use App\Services\Logic\Url\FullH5Url as FullH5UrlService;
 use App\Services\Logic\Url\ShareUrl as ShareUrlService;
 use League\CommonMark\Exception\CommonMarkException;
 use League\CommonMark\GithubFlavoredMarkdownConverter;
+use League\CommonMark\Util\HtmlFilter;
 use Phalcon\Config\Config;
 use Phalcon\Di\Di;
 
@@ -535,12 +536,12 @@ function kg_parse_keywords(string $content): string
  * 解析内容
  *
  * @param string $content
- * @param string $htmlInput (escape|strip)
+ * @param string $htmlInput
  * @param bool $allowUnsafeLinks
  * @return string
  * @throws CommonMarkException
  */
-function kg_parse_markdown(string $content, string $htmlInput = 'escape', bool $allowUnsafeLinks = false): string
+function kg_parse_markdown(string $content, string $htmlInput = HtmlFilter::ESCAPE, bool $allowUnsafeLinks = false): string
 {
     $parser = new GithubFlavoredMarkdownConverter([
         'html_input' => $htmlInput,

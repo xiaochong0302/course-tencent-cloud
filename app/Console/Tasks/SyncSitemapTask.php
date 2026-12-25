@@ -14,7 +14,7 @@ use App\Models\Page as PageModel;
 use App\Models\User as UserModel;
 use Phalcon\Mvc\Model\Resultset;
 
-class SitemapTask extends Task
+class SyncSitemapTask extends Task
 {
 
     /**
