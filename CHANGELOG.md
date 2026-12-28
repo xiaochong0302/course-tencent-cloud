@@ -5,6 +5,7 @@
 - 【优化】.gitignore忽略条目
 - 【优化】xunsearch重建索引
 - 【优化】限制xunsearch搜索最大长度为100字节
+- 【修复】验证码登录crc32碰撞问题
 
 ### [v2.0.3](https://gitee.com/koogua/ctc-pro-v2/releases/v2.0.3)(2026-12-10)
 
