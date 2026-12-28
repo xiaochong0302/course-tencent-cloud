@@ -74,12 +74,19 @@ class Verify extends Service
 
     protected function getMailCacheKey(string $email): string
     {
-        return sprintf('verify-mail-%s', crc32($email));
+        return sprintf('verify-mail-%s', $this->getCacheHashKey($email));
     }
 
     protected function getSmsCacheKey(string $phone): string
     {
-        return sprintf('verify-sms-%s', crc32($phone));
+        return sprintf('verify-sms-%s', $this->getCacheHashKey($phone));
+    }
+
+    protected function getCacheHashKey(string $value): string
+    {
+        $config = $this->getConfig();
+
+        return hash_hmac('sha256', $value, $config->get('key'));
     }
 
 }
