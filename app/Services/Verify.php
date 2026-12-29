@@ -7,6 +7,7 @@
 
 namespace App\Services;
 
+use App\Library\Validators\Common as CommonValidator;
 use Phalcon\Cache\CacheInterface;
 use Phalcon\Support\Helper\Str\Random;
 use Phalcon\Support\HelperFactory;
@@ -48,6 +49,33 @@ class Verify extends Service
         $this->cache->set($key, $code, $lifetime);
 
         return $code;
+    }
+
+    public function deleteCode(string $account): bool
+    {
+        if (CommonValidator::email($account)) {
+            return $this->deleteMailCode($account);
+        }
+
+        if (CommonValidator::phone($account)) {
+            return $this->deleteSmsCode($account);
+        }
+
+        return false;
+    }
+
+    public function deleteSmsCode(string $phone): bool
+    {
+        $key = $this->getSmsCacheKey($phone);
+
+        return $this->cache->delete($key);
+    }
+
+    public function deleteMailCode(string $email): bool
+    {
+        $key = $this->getMailCacheKey($email);
+
+        return $this->cache->delete($key);
     }
 
     public function checkSmsCode(string $phone, string $code): bool

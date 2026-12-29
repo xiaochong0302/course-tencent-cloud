@@ -11,6 +11,7 @@ use App\Library\Utils\Password as PasswordUtil;
 use App\Library\Validators\Common as CommonValidator;
 use App\Models\Account as AccountModel;
 use App\Services\Logic\Service as LogicService;
+use App\Services\Verify as VerifyService;
 use App\Validators\Account as AccountValidator;
 use App\Validators\Verify as VerifyValidator;
 
@@ -68,8 +69,6 @@ class Register extends LogicService
 
             $this->db->commit();
 
-            return $account;
-
         } catch (\Exception $e) {
 
             $this->db->rollback();
@@ -79,11 +78,18 @@ class Register extends LogicService
             $logger->error('Register Account Exception: ' . kg_json_encode([
                     'file' => $e->getFile(),
                     'line' => $e->getLine(),
+                    'code' => $e->getCode(),
                     'message' => $e->getMessage(),
                 ]));
 
             throw new \RuntimeException('sys.trans_rollback');
         }
+
+        $verifyService = new VerifyService();
+
+        $verifyService->deleteCode($post['account']);
+
+        return $account;
     }
 
 }
